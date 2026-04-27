@@ -1,0 +1,123 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:rpm-software-management:createrepo_c:*:*:*:*:*:*:*:*",
+      "reason": "github rpm-software-management/createrepo_c"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:createrepo_c:createrepo_c:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "bzip2-devel",
+      "cmake",
+      "curl-devel",
+      "drpm-devel",
+      "file-devel",
+      "glib-devel",
+      "libffi-devel",
+      "libxml2-devel",
+      "python3-devel",
+      "rpm-devel",
+      "sqlite-devel",
+      "xz-devel",
+      "zchunk-devel",
+      "zlib-devel"
+    ],
+    "Provides": [
+      "mergerepo",
+      "modifyrepo",
+      "createrepo",
+      "createrepo-devel"
+    ],
+    "Requires": [
+      "createrepo_c = 1.2.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/createrepo_c@1.2.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b6e0c06d4167b7c1ea54626588df8e6f3bc37a5974e55947068cc52505384f7c",
+  "metadata_format": 2,
+  "package_dir": "createrepo_c",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/createrepo_c.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "createrepo_c-1.2.1-niceos.tar.gz",
+        "gost12": "6ee5d4945d91bb8e74a659a21d04921336b8f1a762fec68fa5134d635474cd76",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "createrepo_c-1.2.1-niceos.tar.gz",
+        "remote_url": null,
+        "sha256": "f595e9c30674531136fa13d3ce094e7d2ee0460c019af02d285c1d2a310d00ec",
+        "size": 2826240,
+        "token": "createrepo_c-1.2.1-niceos.tar.gz",
+        "wanted": "createrepo_c-1.2.1-niceos.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.2.1-1",
+    "gost12": "ff7c75bc25b860a367dacf33bd730e0b6b86fabde4095928e1dff694edad1608",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "createrepo_c",
+    "preprocessed_sha256": "a67423ecf083088872f13cef6edcb2568feca248a53d346a8d0fcdf6da251b7f",
+    "release": "1",
+    "sha256": "580fa98fde22861bab89d1342ae405623d22119e42bbc21cde3578f6fec0062c",
+    "summary": "Create repositories for the yum package manager",
+    "url": "https://github.com/rpm-software-management/createrepo_c",
+    "version": "1.2.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "rpm-software-management/createrepo_c"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

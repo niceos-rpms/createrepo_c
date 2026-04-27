@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rpm-software-management/createrepo_c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "createrepo_c",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "createrepo_c"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "580fa98fde22861bab89d1342ae405623d22119e42bbc21cde3578f6fec0062c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b6e0c06d4167b7c1ea54626588df8e6f3bc37a5974e55947068cc52505384f7c"
+        }
+      ],
+      "purl": "pkg:rpm/createrepo_c@1.2.1-1",
+      "type": "library",
+      "version": "1.2.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f595e9c30674531136fa13d3ce094e7d2ee0460c019af02d285c1d2a310d00ec"
+        }
+      ],
+      "name": "createrepo_c-1.2.1-niceos.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "createrepo_c-1.2.1-niceos.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "createrepo_c-1.2.1-niceos.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rpm-software-management/createrepo_c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "createrepo_c",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "createrepo_c"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "580fa98fde22861bab89d1342ae405623d22119e42bbc21cde3578f6fec0062c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b6e0c06d4167b7c1ea54626588df8e6f3bc37a5974e55947068cc52505384f7c"
+        }
+      ],
+      "purl": "pkg:rpm/createrepo_c@1.2.1-1",
+      "type": "library",
+      "version": "1.2.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

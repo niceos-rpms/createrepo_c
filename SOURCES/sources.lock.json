@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "createrepo_c-1.2.1-niceos.tar.gz",
+      "gost12": "6ee5d4945d91bb8e74a659a21d04921336b8f1a762fec68fa5134d635474cd76",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "createrepo_c-1.2.1-niceos.tar.gz",
+      "remote_url": null,
+      "sha256": "f595e9c30674531136fa13d3ce094e7d2ee0460c019af02d285c1d2a310d00ec",
+      "size": 2826240,
+      "token": "createrepo_c-1.2.1-niceos.tar.gz",
+      "wanted": "createrepo_c-1.2.1-niceos.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "createrepo_c",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.2.1-1",
+    "name": "createrepo_c",
+    "release": "1",
+    "version": "1.2.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "createrepo_c.spec",
+    "gost12": "ff7c75bc25b860a367dacf33bd730e0b6b86fabde4095928e1dff694edad1608",
+    "preprocessed_sha256": "a67423ecf083088872f13cef6edcb2568feca248a53d346a8d0fcdf6da251b7f",
+    "sha256": "580fa98fde22861bab89d1342ae405623d22119e42bbc21cde3578f6fec0062c"
+  }
+}
