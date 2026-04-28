@@ -1,5 +1,5 @@
 Name:           createrepo_c
-Version:        1.2.1
+Version:        1.2.3
 Release:        1%{?dist}
 Summary:        Create repositories for the yum package manager
 Summary(ru):    Создание репозиториев для менеджера пакетов yum
@@ -96,5 +96,10 @@ popd
 %{_libdir}/pkgconfig/%{name}.pc
 
 %changelog
+* Tue Apr 28 2026 NiceOS Team <support@niceos.ru> - 1.2.3-1
+- EN: Update to upstream version 1.2.3
+- RU: Обновление до версии 1.2.3
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 1.2.1-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
